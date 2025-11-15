@@ -1,0 +1,14 @@
+PIZZA-licious Order Receipt
+----------------------------
+Created: 2025-11-15 09:03:21
+
+Pizzas:
+SIZE_16 Pizza (THIN)
+  Stuffed crust
+  Meats: [PEPPERONI]
+  Cheeses: [MOZZARELLA]
+  Sauces: [MARINARA]
+  Price: $21.75
+
+
+Total: $21.75
